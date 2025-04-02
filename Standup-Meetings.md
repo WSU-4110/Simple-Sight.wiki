@@ -1,4 +1,4 @@
-## Meeting 1: January 18, 2025
+# Meeting 1: January 18, 2025
 Focus: Project kickoff & role assignment
     •    Kailie: Helped brainstorm app concept and camera feature ideas
     •    Krutika: Researched Firebase setup and structure
