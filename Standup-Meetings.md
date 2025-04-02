@@ -144,7 +144,7 @@ Next Steps:
 
     •    Rework username loading logic using onAuthStateChanged
 
-❌ Week of March 9 – Spring Break (no meeting)
+# Week of March 9 – Spring Break (no meeting)
 
 # Meeting 9: March 25, 2025
 
