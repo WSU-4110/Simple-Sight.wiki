@@ -164,11 +164,11 @@ Next Steps:
 
 # Meeting 10: April 1, 2025
 
-Kailie: Investigated and helped test the persistent guest username issue. Helped validate UI behavior during login/logout.
+    •    Kailie: Investigated and helped test the persistent guest username issue. Helped validate UI behavior during login/logout.
 
-Krutika: Fixed user authentication persistence bug.
+    •    Krutika: Fixed user authentication persistence bug.
 
-Jacob: Configured project for testing with Jest. Added tests related to persistent storage and notifications. Refactored prompt UI.
+    •    Jacob: Configured project for testing with Jest. Added tests related to persistent storage and notifications. Refactored prompt UI.
 
 Struggles:
 
