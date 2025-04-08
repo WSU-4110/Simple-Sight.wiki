@@ -187,27 +187,27 @@ Focus: Final testing of gallery functionality and ensuring smooth app flow for s
 
     •    Kailie:
 
-    •    The issue where the toggle for enabling/disabling notifications wasn't working has been resolved.
+         The issue where the toggle for enabling/disabling notifications wasn't working has been resolved.
 
-    •    Cleaned up the time picker UI.
+         Cleaned up the time picker UI.
 
-    •    Applied styling adjustments for better alignment and spacing, ensuring a consistent and clean look across the Settings screen.
+         Applied styling adjustments for better alignment and spacing, ensuring a consistent and clean look across the Settings screen.
 
-    •    Krutika:
+         Krutika:
 
-    •    Added date formatting for when each image was uploaded, and displayed on picture.
+         Added date formatting for when each image was uploaded, and displayed on picture.
 
-    •    Implemented functionality to display the username of the user who uploaded each image.
+         Implemented functionality to display the username of the user who uploaded each image.
 
-    •    Fetched username from Firebase Firestore and displayed is above each image in the feed.
+         Fetched username from Firebase Firestore and displayed is above each image in the feed.
 
-    •    Added username styling and displayed in a separate box for a clean and pleasant look.
+         Added username styling and displayed in a separate box for a clean and pleasant look.
 
-    •    Fixed update username alert bug.
+         Fixed update username alert bug.
 
-    •    Jacob:
+         Jacob:
 
-    •    Fixed persistent login bug.
+         Fixed persistent login bug.
 
 Struggles:
 
