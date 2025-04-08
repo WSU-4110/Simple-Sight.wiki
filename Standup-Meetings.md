@@ -187,8 +187,6 @@ Focus: Final testing of gallery functionality and ensuring smooth app flow for s
 
     •    Kailie:
 
-    •    Jacob:
-
     •    Krutika:
 
 Struggles:
