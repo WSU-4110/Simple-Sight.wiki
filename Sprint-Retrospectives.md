@@ -46,7 +46,9 @@ This sprint centers around enhancing the settings screen functions and UI elemen
 
 ### Kailie: 
 
-• Polish and beautify UI across app
+UI/UX polish across core screens including camera, settings, and gallery
+
+Ensured responsive layouts and Expo Go compatibility on real devices
 
 ### Krutika:
 
