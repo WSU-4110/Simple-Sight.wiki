@@ -185,7 +185,15 @@ Next Steps:
 
 Focus: Final testing of gallery functionality and ensuring smooth app flow for submission
 
-    •    Kailie: 
+    •    Kailie: Fixed "Enable Notifications" Toggle Issue:
+
+The issue where the toggle for enabling/disabling notifications wasn't working has been resolved. Now, the toggle updates correctly and calls the corresponding functions to either schedule daily notifications or disable them.
+
+Refined the Time Picker UI:
+Cleaned up the time picker UI by removing the redundant "Time" text that was being displayed twice.
+
+Other UI Improvements:
+Applied styling adjustments for better alignment and spacing, ensuring a consistent and clean look across the Settings screen.
 
     •    Krutika:
 
