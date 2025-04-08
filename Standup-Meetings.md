@@ -181,3 +181,20 @@ Next Steps:
     •    Expand testing coverage to camera, feed, and settings screens. Finalize UI spacing and responsive layout polish. Preparing 
          screenshots and content for documentation/wiki.
 
+# Meeting 11: ???
+
+Focus: Final testing of gallery functionality and ensuring smooth app flow for submission
+
+    •    Kailie:
+
+    •    Jacob:
+
+    •    Krutika:
+
+Struggles:
+
+    •    
+
+Next Steps:
+
+    •    FINALIZE AND SUBMIT
