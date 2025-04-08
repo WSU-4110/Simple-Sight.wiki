@@ -16,6 +16,15 @@ This app provides users with a unique **daily prompt**, allows them to **capture
 
 ---
 
+## 📦 Software Requirements
+- **Platform:** Android & iOS (Expo + React Native)
+- **Dependencies:** Firebase, AsyncStorage, Expo Camera, Notifications
+- **Testing Tool:** Expo Go
+- **Backend:** Firebase Auth, Firestore, Firebase Storage
+- **Permissions:** Camera, Notifications, Storage Access
+
+---
+
 ## 👥 Meet the Team
 
 - **Kailie** – UI/UX Design, Camera Implementation, Settings Screen  
@@ -24,6 +33,5 @@ This app provides users with a unique **daily prompt**, allows them to **capture
 
 ---
 
-We hope you enjoy using Simple-Sight! 🎉  
-
+We hope you enjoy using Simple-Sight! 🎉
 
