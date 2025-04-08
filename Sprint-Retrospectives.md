@@ -72,3 +72,35 @@ Ensured responsive layouts and Expo Go compatibility on real devices
 
 • Migrate project to Expo Go and ensure all components function properly on real device. 
  
+# Sprint 3 Retrospective: April 8, 2025
+
+**Sprint Focus:**  
+This sprint focused on final testing and polish across all app components, resolving lingering bugs, ensuring the upload-to-gallery flow works properly, and preparing the app for documentation, deployment, and presentation. The goal was to create a smooth, complete user experience on real devices.
+
+---
+
+## Kailie
+- Finalized UI spacing, alignment, and polish across camera and settings screens  
+- Validated end-to-end photo upload experience and tested the gallery view  
+- Participated in testing and troubleshooting the photo sync issue with gallery  
+
+---
+
+## Krutika
+- Debugged Firebase upload logic and ensured metadata sync with Firestore  
+- Reviewed and cleaned up security rules in Firebase for production readiness  
+- Supported full gallery test to confirm all photos are properly saved and retrieved  
+
+---
+
+## Jacob
+- Conducted full app testing from daily prompt to gallery view  
+- Assisted with logic adjustments for image upload-to-gallery sync  
+- Helped finalize documentation structure and presentation prep  
+
+---
+
+## 🔧 Group Tasks
+- Reviewed app behavior on real devices using Expo Go  
+- Completed all required documentation including GitHub Wiki and SRS  
+- Prepared project for final demo and submission
