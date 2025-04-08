@@ -185,7 +185,7 @@ Next Steps:
 
 Focus: Final testing of gallery functionality and ensuring smooth app flow for submission
 
-    •    Kailie:
+    •    Kailie: 
 
     •    Krutika:
 
