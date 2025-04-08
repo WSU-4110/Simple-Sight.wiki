@@ -164,7 +164,7 @@ Next Steps:
 
 # Meeting 10: April 1, 2025
 
-    •    Kailie: Investigated and helped test the persistent guest username issue. Helped validate UI behavior during login/logout. Fixed notification big.
+    •    Kailie: Investigated and helped test the persistent guest username issue. Helped validate UI behavior during login/logout. Fixed notification bug.
 
     •    Krutika: Fixed user authentication persistence bug.
 
