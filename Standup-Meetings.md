@@ -164,17 +164,20 @@ Next Steps:
 
 # Meeting 10: April 1, 2025
 
-Focus: Implement tests, add project up with documentation, improve repo. 
+Kailie: Investigated and helped test the persistent guest username issue. Helped validate UI behavior during login/logout.
 
-    •    Krutika: Fixed user authentication persistence bug. 
+Krutika: Fixed user authentication persistence bug.
 
-    •    Jacob: Configured project for testing with Jest. Added tests related to persistent storage and notifications. Refactored prompt UI. 
+Jacob: Configured project for testing with Jest. Added tests related to persistent storage and notifications. Refactored prompt UI.
 
 Struggles:
 
-    •    Setting up Jest, mocking Async Storage and expo-notifications for testing. 
+Setting up Jest, mocking AsyncStorage and expo-notifications for testing.
+
+Inconsistent loading of username during auth transitions
 
 Next Steps:
 
-    •    Continue testing implementation. 
+    •    Expand testing coverage to camera, feed, and settings screens. Finalize UI spacing and responsive layout polish. Preparing 
+         screenshots and content for documentation/wiki.
 
