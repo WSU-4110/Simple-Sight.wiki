@@ -186,18 +186,27 @@ Next Steps:
 Focus: Final testing of gallery functionality and ensuring smooth app flow for submission
 
     •    Kailie:
+
     •    The issue where the toggle for enabling/disabling notifications wasn't working has been resolved.
+
     •    Cleaned up the time picker UI.
+
     •    Applied styling adjustments for better alignment and spacing, ensuring a consistent and clean look across the Settings screen.
 
     •    Krutika:
+
     •    Added date formatting for when each image was uploaded, and displayed on picture.
+
     •    Implemented functionality to display the username of the user who uploaded each image.
+
     •    Fetched username from Firebase Firestore and displayed is above each image in the feed.
+
     •    Added username styling and displayed in a separate box for a clean and pleasant look.
+
     •    Fixed update username alert bug.
 
     •    Jacob:
+
     •    Fixed persistent login bug.
 
 Struggles:
