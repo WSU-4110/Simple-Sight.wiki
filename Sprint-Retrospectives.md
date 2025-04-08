@@ -1,106 +1,90 @@
-# Sprint 1 Retrospective: Meeting on February 13, 2025
+# 📆 Sprint Retrospectives
 
-## Sprint Focus:
+---
+
+## ✅ Sprint 1 Retrospective: February 13, 2025
+
+### Sprint Focus:
 This sprint concentrates on strengthening user authentication features, improving UI across core screens, implementing and refining camera functionality, and resolving bugs affecting development and simulator builds. Emphasis was placed on ensuring all team members could run the project smoothly in their local environments.
 
-## Team Contributions
+---
 
-### Kailie:
+### 👤 Kailie:
+- Styled UI for welcome and signup screens  
+- Integrated random prompt functionality and created prompt UI  
+- Planned and designed UI for camera  
 
-• Style UI for welcome and signup screens. 
+### 👤 Krutika:
+- Created welcome and signup screens and added them to navigation  
+- Set up Firebase database and integrated authentication  
+- Assisted members with Firebase installation and configuration  
 
-• Integrate random prompt functionality and create prompt UI. 
+### 👤 Jacob:
+- Improved notification functionality  
+- Implemented camera functionality and helped configure dependencies  
+- Linked camera view to open from notifications  
 
-• Plan and design UI for camera. 
+### 👤 Israel:
+- Fixed Android emulator issues and platform-specific bugs  
+- Adjusted settings screen UI and combined settings functions  
 
-### Krutika:
+### 👥 Group Tasks:
+- Ensured all members could run the app and test new features locally  
+- Emphasized consistent testing across devices  
 
-• Create welcome and signup screens and configure both into the app’s navigation.
+---
 
-• Create Firebase database, link to the app, and integrate user authentication services.
+## ✅ Sprint 2 Retrospective: March 4, 2025
 
-• Assist members with installing and running Firebase dependencies. 
+### Sprint Focus:
+This sprint centered around enhancing the settings screen functions and UI elements, resolving persistent authentication bugs, migrating from react-native-firebase to expo-firebase, and beginning structured testing. Additional goals included improving documentation and refining app stability with a focus on compatibility with Expo Go, as well as fetching and displaying images from the database.
 
-### Jacob:
+---
 
-• Improve notification functionality. 
+### 👤 Kailie:
+- UI/UX polish across core screens including camera, settings, and gallery  
+- Ensured responsive layouts and Expo Go compatibility on real devices  
+- Helped troubleshoot Firebase-related issues alongside the team  
 
-• Implement camera functionality and assist team members with camera dependency installation and usage.
+### 👤 Krutika:
+- Added username editing and persistent login  
+- Assisted with downloading photos from cloud storage  
+- Refactored the app to migrate from react-native-firebase to expo-firebase  
 
-• Configure camera to open from notifications. 
+### 👤 Jacob:
+- Helped with Expo-firebase transition and testing in Expo Go  
+- Refactored prompt UI for consistency across tabs  
+- Worked on uploading/downloading photos from Firebase  
 
-### Israel:
+### 👥 Group Tasks:
+- Configured project for testing with Jest  
+- Migrated project to Expo Go and tested on real devices  
 
-• Resolve incompatibility issues with Android emulator and resolve Android specific bugs. 
+---
 
-• Adjust settings screen UI and consolidate settings functions. 
+## ✅ Sprint 3 Retrospective: April 8, 2025
 
-### Group:
-
-• Ensure all team members can successfully run the app and are leaving adequate time to test new functions.
-
-# Sprint 2 Retrospective: Meeting on March 4, 2025
-
-## Sprint Focus: 
-This sprint centers around enhancing the settings screen functions and UI elements, resolving persistent authentication bugs, migrating from react-native-firebase to expo-firebase, and beginning structured testing. We will also improve documentation and refine app stability with a focus on compatibility with Expo Go. Finally, fetching photos from the database and displaying them in the app will be an additional focus. 
-
-### Kailie: 
-
-UI/UX polish across core screens including camera, settings, and gallery
-
-Ensured responsive layouts and Expo Go compatibility on real devices
-
-### Krutika:
-
-• Add username edibility and persistent user login status. 
-
-• Assist with photo downloading from cloud storage. 
-
-• Refactor app to work with expo-firebase rather than react-native-firebase. 
-
-### Jacob:
-
-• Assist with transition to expo-firebase and configure app to work in Expo Go.
-
-• Refactor prompt UI for consistency and edibility across tabs. 
-
-• Work on ability to download photos from cloud storage and ensure photos upload properly.
-
-### Group:
-
-• Configure project for testing with Jest.
-
-• Migrate project to Expo Go and ensure all components function properly on real device. 
- 
-# Sprint 3 Retrospective: April 8, 2025
-
-**Sprint Focus:**  
+### Sprint Focus:
 This sprint focused on final testing and polish across all app components, resolving lingering bugs, ensuring the upload-to-gallery flow works properly, and preparing the app for documentation, deployment, and presentation. The goal was to create a smooth, complete user experience on real devices.
 
 ---
 
-## Kailie
+### 👤 Kailie:
 - Finalized UI spacing, alignment, and polish across camera and settings screens  
 - Validated end-to-end photo upload experience and tested the gallery view  
 - Participated in testing and troubleshooting the photo sync issue with gallery  
 
----
-
-## Krutika
+### 👤 Krutika:
 - Debugged Firebase upload logic and ensured metadata sync with Firestore  
-- Reviewed and cleaned up security rules in Firebase for production readiness  
-- Supported full gallery test to confirm all photos are properly saved and retrieved  
+- Reviewed and cleaned up Firebase security rules for production readiness  
+- Supported gallery tests to confirm all photos are properly saved and retrieved  
 
----
+### 👤 Jacob:
+- Conducted full app testing from daily prompt to gallery display  
+- Assisted with fixing logic for upload-to-gallery syncing  
+- Helped finalize documentation and prep for team presentation  
 
-## Jacob
-- Conducted full app testing from daily prompt to gallery view  
-- Assisted with logic adjustments for image upload-to-gallery sync  
-- Helped finalize documentation structure and presentation prep  
-
----
-
-## Group Tasks
-- Reviewed app behavior on real devices using Expo Go  
-- Completed all required documentation including GitHub Wiki and SRS  
-- Prepared project for final demo and submission
+### 👥 Group Tasks:
+- Reviewed full app behavior on real devices via Expo Go  
+- Completed final documentation including GitHub Wiki and SRS  
+- Prepared and rehearsed for final demo and project submission  
