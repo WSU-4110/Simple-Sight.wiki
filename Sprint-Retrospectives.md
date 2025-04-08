@@ -100,7 +100,7 @@ This sprint focused on final testing and polish across all app components, resol
 
 ---
 
-## 🔧 Group Tasks
+## Group Tasks
 - Reviewed app behavior on real devices using Expo Go  
 - Completed all required documentation including GitHub Wiki and SRS  
 - Prepared project for final demo and submission
