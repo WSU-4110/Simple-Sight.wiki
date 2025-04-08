@@ -202,7 +202,7 @@ Focus: Final testing of gallery functionality and ensuring smooth app flow for s
 
 Struggles:
 
-    •    
+    •    Bugs that we fixed. The username, authentication, toggling notifications.
 
 Next Steps:
 
